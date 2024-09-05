@@ -1,7 +1,7 @@
 # getItemIds
 
 signature:
-```
+```lua
 getItemIds(
     containsFilter: str | filter: table {
         [itemid: regex],
