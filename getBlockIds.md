@@ -1,7 +1,7 @@
 # getBlockIds
 
 signature:
-```
+```lua
 getBlockIds(
     containsFilter: str | filter: table {
         [blockid: regex],
