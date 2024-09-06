@@ -2,3 +2,7 @@
 - [resourceapi](https://github.com/FireDragon91245/CCT-Resource-API/wiki/resourceapi)
   - [getItemIds](https://github.com/FireDragon91245/CCT-Resource-API/wiki/getItemIds)
   - [getBlockIds](https://github.com/FireDragon91245/CCT-Resource-API/wiki/getBlockIds)
+  - [getRecipeIds](https://github.com/FireDragon91245/CCT-Resource-API/wiki/getRecipeIds)
+  - [getRecipeInfo](https://github.com/FireDragon91245/CCT-Resource-API/wiki/getRecipeInfo)
+  - [getBlockInfo](https://github.com/FireDragon91245/CCT-Resource-API/wiki/getBlockInfo)
+  - [imageBytesToCCFormat](https://github.com/FireDragon91245/CCT-Resource-API/wiki/imageBytesToCCFormat)
